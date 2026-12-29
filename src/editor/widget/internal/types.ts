@@ -68,6 +68,6 @@ export interface BlockConfig {
   categoryClass: {
     text: string
     iconId: string
-    blocks: (/** TODO */any)[]
+    blocks: (/** TODO */ any)[]
   }
 }

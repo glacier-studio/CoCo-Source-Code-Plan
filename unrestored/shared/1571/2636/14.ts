@@ -11,7 +11,7 @@ import * as /* [auto-meaningful-name] */Module_6 from /* 6 */"./6"
 import * as /* [auto-meaningful-name] */Src_shared_ui_language from /* 23 */"../../../../src/shared/ui/language"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"./20/index"
 import * as /* [auto-meaningful-name] */Module_28 from /* 28 */"./28/index"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"./55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../src/shared/player/console"
 var c = {}
 function l(e, t) {
   c[e] = t

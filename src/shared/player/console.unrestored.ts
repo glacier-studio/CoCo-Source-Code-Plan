@@ -8,13 +8,13 @@
 
 export { EXTENSION_WIDGET_MESSAGE_TYPE as a }
 export { d as b }
-import * as /* [auto-meaningful-name] */Module_6 from /* 6 */"./6"
-import * as /* [auto-meaningful-name] */Module_27 from /* 27 */"./27"
-import * as /* [auto-meaningful-name] */Module_39 from /* 39 */"./39"
-import * as /* [auto-meaningful-name] */Module_68 from /* 68 */"./68"
-import * as /* [auto-meaningful-name] */Module_28 from /* 28 */"./28/index"
-import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"./20/index"
-import * as /* [auto-meaningful-name] */Module_91 from /* 91 */"./91"
+import * as /* [auto-meaningful-name] */Module_6 from /* 6 */"../../../unrestored/shared/1571/2636/6"
+import * as /* [auto-meaningful-name] */Module_27 from /* 27 */"../../../unrestored/shared/1571/2636/27"
+import * as /* [auto-meaningful-name] */Module_39 from /* 39 */"../../../unrestored/shared/1571/2636/39"
+import * as /* [auto-meaningful-name] */Module_68 from /* 68 */"../../../unrestored/shared/1571/2636/68"
+import * as /* [auto-meaningful-name] */Module_28 from /* 28 */"../../../unrestored/shared/1571/2636/28/index"
+import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../../unrestored/shared/1571/2636/20/index"
+import * as /* [auto-meaningful-name] */Module_91 from /* 91 */"../../../unrestored/shared/1571/2636/91"
 var /* [auto-meaningful-name] */EXTENSION_WIDGET_MESSAGE_TYPE = "EXTENSION_WIDGET_MESSAGE_TYPE"
 var d = new (function () {
   function e() {

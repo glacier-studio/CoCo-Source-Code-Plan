@@ -17,7 +17,7 @@ import * as /* [auto-meaningful-name] */Module_91 from /* 91 */"../../91"
 import * as /* [auto-meaningful-name] */Module_68 from /* 68 */"../../68"
 import * as /* [auto-meaningful-name] */Module_48 from /* 48 */"../../48/index"
 import * as /* [auto-meaningful-name] */Module_9 from /* 9 */"../../9"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Module_64 from /* 64 */"../../64/index"
 import * as /* [auto-meaningful-name] */Module_143 from /* 143 */"../../37/143"
 function te(e) {

@@ -7,7 +7,7 @@
 "use strict"
 
 import * as /* [auto-meaningful-name] */Module_112 from /* 112 */"../../../34/347/112"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../index"
 import /* [auto-meaningful-name] */React from /* 0 */"react"
 import * as /* [auto-meaningful-name] */Module_549 from /* 549 */"../../../549/index"

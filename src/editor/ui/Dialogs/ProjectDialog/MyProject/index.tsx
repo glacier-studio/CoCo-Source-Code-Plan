@@ -55,7 +55,7 @@ function je(e) {
 }
 
 interface IProjectItemProps {
-  project: (/** TODO */any)
+  project: /* TODO */ any
   onClick(id: string, name: string, updateTime: string): void
   onDelete(id: string, name: string, isCollWork: boolean): void
   filterType: EType

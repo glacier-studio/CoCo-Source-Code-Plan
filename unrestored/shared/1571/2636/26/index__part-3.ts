@@ -14,7 +14,7 @@ import * as /* [auto-meaningful-name] */RegeneratorRuntime from /* 1 */"regenera
 import /* [auto-meaningful-name] */RegeneratorRuntime1 from /* 1 */"regenerator-runtime"
 import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"../7"
 import * as /* [auto-meaningful-name] */Module_209 from /* 209 */"../207/209/index"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Module_53 from /* 53 */"../53"
 import * as /* [auto-meaningful-name] */Module_47 from /* 47 */"../47"
 import * as /* [auto-meaningful-name] */Module_125 from /* 125 */"../../../../../src/shared/packages/@crc/blink/src/core/di"

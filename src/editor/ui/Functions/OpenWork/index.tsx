@@ -8,7 +8,7 @@ import * as React from "react"
 
 import { me } from "../../../../../unrestored/shared/1571/2636/index__part-5"
 import { AC, IC } from "../../../../../unrestored/shared/1571/2636/index__part-140"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../../unrestored/shared/1571/2636/37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../redux/index"
 import axios from "axios"
 import * as /* [auto-meaningful-name] */Shared_player_audit from "../../../../shared/player/audit"
 import * as /* [auto-meaningful-name] */Module_141 from /* 141 */"../../../../../unrestored/shared/1571/2636/141/index"

@@ -6,7 +6,7 @@
 
 import * as /* [auto-meaningful-name] */Module_9 from /* 9 */"../../../../../../unrestored/shared/1571/2636/9"
 import * as /* [auto-meaningful-name] */Shared_tools from "../../../../../shared/tools"
-import * as /* [auto-meaningful-name] */Module_85 from /* 85 */"../../../../../../unrestored/shared/1571/2636/34/85"
+import { formatWidgetMessage } from "../../../../../shared/widget/custom/language"
 
 import * as CustomWidgetTypes from "../../../../../shared/widget/custom/types"
 
@@ -75,7 +75,7 @@ export function getCustomWidgetBlockParamShadow(valueType: CustomWidgetTypes.Val
 
 function he(e, t) {
   return t.map(function (t) {
-    var n = Module_85.a(e, t.label)
+    var n = formatWidgetMessage(e, t.label)
     if (undefined === n) {
       n = t.label
     }

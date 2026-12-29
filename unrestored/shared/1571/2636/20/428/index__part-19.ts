@@ -9,7 +9,7 @@
 import { hr } from "./index__part-7"
 import { jo } from "./index__part-9"
 import * as /* [auto-meaningful-name] */Module_72 from /* 72 */"../../48/72"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_48 from /* 48 */"../../48/index"
 import * as /* [auto-meaningful-name] */Module_14 from /* 14 */"../../14"
 import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"../../7"

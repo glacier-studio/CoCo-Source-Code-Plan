@@ -16,7 +16,7 @@ import { useSelector, useDispatch } from "react-redux"
 import React, { ReactNode, useState, useRef, useCallback, useEffect, useLayoutEffect } from "react"
 import * as /* [auto-meaningful-name] */Module_738 from /* 738 */"../../../../../unrestored/shared/1571/2636/738/index"
 import * as /* [auto-meaningful-name] */Module_68 from /* 68 */"../../../../../unrestored/shared/1571/2636/68"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../unrestored/shared/1571/2636/55"
+import * as EditorConsole from /* 55 */"../../../../shared/player/console"
 import * as BuiltInWidgetTypes from "../../../widget/built-in/types"
 import styles from "./index.module.css"
 
@@ -113,7 +113,7 @@ export const Player = React.memo(() => {
         sourceMessage += `${widgetTitle} `
       }
     }
-    if (data.msgType === Module_55.a) {
+    if (data.msgType === EditorConsole.EXTENSION_WIDGET_MESSAGE_TYPE) {
       if (widgetType && !LoadCustomWidget.isExtensions(widgetType)) {
         data.message = Language.d(data.message, data.values)
       }

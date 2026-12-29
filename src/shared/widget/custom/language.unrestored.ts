@@ -11,10 +11,10 @@ export { c as b }
 export { l as e }
 export { u as d }
 export { d as a }
-import * as /* [auto-meaningful-name] */Module_11 from /* 11 */"../11"
-import * as /* [auto-meaningful-name] */Src_shared_ui_language from /* 23 */"../../../../../src/shared/ui/language"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../37/index"
-import * as /* [auto-meaningful-name] */Src_shared_widget_custom_type from /* 78 */"../../../../../src/shared/widget/custom/type"
+import * as /* [auto-meaningful-name] */Module_11 from /* 11 */"../../../../unrestored/shared/1571/2636/11"
+import * as /* [auto-meaningful-name] */Src_shared_ui_language from /* 23 */"../../ui/language"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../editor/redux/index"
+import * as /* [auto-meaningful-name] */Src_shared_widget_custom_type from /* 78 */"./type"
 function s(e) {
   return "".concat(e, ".__widgetName")
 }

@@ -5,7 +5,7 @@
  */
 
 import { getCustomWidgetBlockParamShadow, he } from "./utils"
-import * as /* [auto-meaningful-name] */Module_85 from /* 85 */"../../../../../../unrestored/shared/1571/2636/34/85"
+import { formatWidgetMessage } from "../../../../../shared/widget/custom/language"
 import * as /* [auto-meaningful-name] */Module_118 from /* 118 */"../../../../../../unrestored/shared/1571/2636/118/index"
 import * as LoadCustomWidget from "../../../../../shared/widget/custom/load"
 import { getBlockResources } from "../.."
@@ -33,7 +33,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
         }
         this.set_disabled(false)
         const { label, params, subTypes, tooltip, blockOptions, key } = types
-        const processedLabel = Module_85.a(this.widgetType, label)
+        const processedLabel = formatWidgetMessage(this.widgetType, label)
         if (this.isAnyWidget) {
           const anyWidgetLabel = "任意" + LoadCustomWidget.getWidgetTitle(this.widgetType)
           this.get_input("WIDGET_ID_CONTAINER")?.append_field(anyWidgetLabel)
@@ -47,7 +47,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
           this.get_input("WIDGET_ID_CONTAINER")?.append_field(WidgetIDField, "WIDGET_ID")
         }
         if (tooltip) {
-          const processedTooltip = Module_85.a(this.widgetType, tooltip)
+          const processedTooltip = formatWidgetMessage(this.widgetType, tooltip)
           this.set_tooltip(processedTooltip)
         }
         if (blockOptions?.icon) {
@@ -76,7 +76,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
         }
         params.forEach(({ key, label, dropdown }) => {
           const processedKey = `PARAM_${key}`
-          const processedLabel = Module_85.a(this.widgetType, label)
+          const processedLabel = formatWidgetMessage(this.widgetType, label)
           if (dropdown) {
             const dropdownField = new Module_118.a({
               type: "field_coco_dropdown",
@@ -225,7 +225,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
         }
         this.set_disabled(false)
         const { label, valueType, tooltip, blockOptions = {} } = types
-        const processedLabel = Module_85.a(this.widgetType, label)
+        const processedLabel = formatWidgetMessage(this.widgetType, label)
         this.set_field_value(Blink.Msg.WIDGET_OF, "PROPERTY")
         if (this.isAnyWidget) {
           const title = LoadCustomWidget.getWidgetTitle(this.widgetType)
@@ -246,7 +246,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
           keys.forEach((key) => {
             const types = LoadCustomWidget.getPropertyTypes(this.widgetType, key)
             if (types) {
-              const processedLabel = Module_85.a(this.widgetType, types.label)
+              const processedLabel = formatWidgetMessage(this.widgetType, types.label)
               options.push([processedLabel, key])
             } else {
               console.error("WIDGET_GET_MUTATOR getWidgetProperty error", this.widgetType, key)
@@ -288,7 +288,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
         const processedValueType = LoadCustomWidget.processValueType(valueType)
         this.set_output(true, processedValueType)
         if (tooltip) {
-          const processedTooltip = Module_85.a(this.widgetType, tooltip)
+          const processedTooltip = formatWidgetMessage(this.widgetType, tooltip)
           this.set_tooltip(processedTooltip)
         }
       },
@@ -345,7 +345,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
         let validatorsGreaterThanValue: number | undefined
         let validatorsLessThanValue: number | undefined
         const { valueType, defaultValue, label, tooltip, checkType, dropdown, validators, blockOptions = {} } = types
-        const processedLabel = Module_85.a(this.widgetType, label)
+        const processedLabel = formatWidgetMessage(this.widgetType, label)
         let validatorsIsInteger = false
         if (validators && valueType === "number") {
           const validators0 = validators
@@ -388,7 +388,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
                   validatorsGreaterThanValue = 0
                 }
               }
-              const processedLabel = Module_85.a(this.widgetType, types.label)
+              const processedLabel = formatWidgetMessage(this.widgetType, types.label)
               options.push([processedLabel, key])
             } else {
               console.error("WIDGET_GET_MUTATOR getWidgetProperty error", this.widgetType, key)
@@ -488,7 +488,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
           } else {
             let processedDefaultValue = ""
             if (valueType === "string") {
-              processedDefaultValue = Module_85.a(this.widgetType, String(defaultValue))
+              processedDefaultValue = formatWidgetMessage(this.widgetType, String(defaultValue))
             }
             const shadow = getCustomWidgetBlockParamShadow(valueType, processedDefaultValue || defaultValue)
             this.append_shadow_input("VALUE", shadow).set_check(processedCheckType)
@@ -506,7 +506,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
           }
         }
         if (tooltip) {
-          const processedTooltip = Module_85.a(this.widgetType, tooltip)
+          const processedTooltip = formatWidgetMessage(this.widgetType, tooltip)
           this.set_tooltip(processedTooltip)
         }
       },
@@ -597,7 +597,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
         const { label, params, tooltip, blockOptions = {}, valueType } = types
         if (blockOptions.callMethodLabel !== false) {
           const callMethodLabel = (blockOptions.callMethodLabel?.toString()) || ""
-          const processedCallMethodLabel = Module_85.a(this.widgetType, callMethodLabel) || Blink.Msg.WIDGET_METHOD_CALL_MSG
+          const processedCallMethodLabel = formatWidgetMessage(this.widgetType, callMethodLabel) || Blink.Msg.WIDGET_METHOD_CALL_MSG
           const textField = new FieldLabel({
             text: processedCallMethodLabel
           })
@@ -617,19 +617,19 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
           const processedValueType = LoadCustomWidget.processValueType(valueType)
           this.set_output(true, processedValueType)
         }
-        const processedLabel = Module_85.a(this.widgetType, label)
+        const processedLabel = formatWidgetMessage(this.widgetType, label)
         if (processedLabel) {
           this.append_dummy_input().append_field(processedLabel, "METHOD")
         }
         if (tooltip) {
-          const processedTooltip = Module_85.a(this.widgetType, tooltip)
+          const processedTooltip = formatWidgetMessage(this.widgetType, tooltip)
           this.set_tooltip(processedTooltip)
         }
         if (false === blockOptions.inputsInline) {
           this.set_inputs_inline(blockOptions.inputsInline)
         }
         params.forEach(({ label, labelAfter, valueType, checkType, defaultValue, key, dropdown, controller }) => {
-          const processedLabel = Module_85.a(this.widgetType, label)
+          const processedLabel = formatWidgetMessage(this.widgetType, label)
           const processedKey = `PARAM_${key}`
           if (dropdown) {
             const field = new Module_118.a({
@@ -664,7 +664,7 @@ export function setBlockGroupProfile(__manager: BlockProfileManager, Blink: type
             }
           }
           if (labelAfter) {
-            const processedLabelAfter = Module_85.a(this.widgetType, labelAfter)
+            const processedLabelAfter = formatWidgetMessage(this.widgetType, labelAfter)
             this.append_dummy_input("").append_field(processedLabelAfter, `${processedKey}_LABEL_AFTER`)
           }
         })

@@ -7,7 +7,7 @@
 import { ze, Ye } from "./413__part-19"
 import * as /* [auto-meaningful-name] */Module_313 from /* 313 */"../313"
 import * as /* [auto-meaningful-name] */Module_67 from /* 67 */"./index"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../index"
 import * as /* [auto-meaningful-name] */Module_9 from /* 9 */"../../../9"
 import * as /* [auto-meaningful-name] */Module_206 from /* 206 */"../../../206"

@@ -5,7 +5,7 @@
  */
 
 export { FLYOUT_COMPONENTS_LABEL as b }
-export { CATEGORIES as a }
+export { LINES as a }
 export { SPACE as c }
 export { TOOLBOXES as f }
 export { l as e }
@@ -20,7 +20,7 @@ export const FLYOUT_COMPONENTS_LABEL = {
   STORAGE: "STORAGE"
 }
 
-const CATEGORIES = {
+const LINES = {
   NUMBER: {
     id: "category_number",
     label: "数字"
@@ -73,10 +73,10 @@ const TOOLBOXES = {
     text: "%{BKY_CONTROL}",
     iconId: "icon-toolbox-control",
     blocks: [
-      `<label type="${CATEGORIES.CONDITION.id}"></label>`,
+      `<label type="${LINES.CONDITION.id}"></label>`,
       "controls_if",
       SPACE,
-      `<label type="${CATEGORIES.CIRCLE.id}"></label>`,
+      `<label type="${LINES.CIRCLE.id}"></label>`,
       "loop_conditionally",
       "loop_finitely",
       "loop_infinitely",
@@ -85,11 +85,11 @@ const TOOLBOXES = {
       "break_loop",
       "continue_loop",
       SPACE,
-      `<label type="${CATEGORIES.WAIT.id}"></label>`,
+      `<label type="${LINES.WAIT.id}"></label>`,
       "sleep",
       "wait_until",
       SPACE,
-      `<label type="${CATEGORIES.CONSOLE.id}"></label>`,
+      `<label type="${LINES.CONSOLE.id}"></label>`,
       "new_console_log"
     ]
   },
@@ -116,7 +116,7 @@ const TOOLBOXES = {
     text: "%{BKY_OPERATOR}",
     iconId: "icon-toolbox-operation",
     blocks: [
-      `<label type="${CATEGORIES.NUMBER.id}"></label>`,
+      `<label type="${LINES.NUMBER.id}"></label>`,
       "math_shadow_number",
       "math_operation",
       "math_random_integer",
@@ -129,13 +129,13 @@ const TOOLBOXES = {
       "math_check_divisible",
       "math_number_property",
       SPACE,
-      `<label type="${CATEGORIES.BOOL.id}"></label>`,
+      `<label type="${LINES.BOOL.id}"></label>`,
       "math_compare",
       "logic_operation",
       "logic_negate",
       "logic_boolean",
       SPACE,
-      `<label type="${CATEGORIES.STRING.id}"></label>`,
+      `<label type="${LINES.STRING.id}"></label>`,
       "text_shadow",
       "text_join",
       "text_get_length",
