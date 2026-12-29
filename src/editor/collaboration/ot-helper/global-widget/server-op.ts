@@ -9,7 +9,7 @@ import * as /* [auto-meaningful-name] */Shared_widget_custom_load from "../../..
 import * as /* [auto-meaningful-name] */Shared_ui_language from "../../../../shared/ui/language"
 import * as /* [auto-meaningful-name] */Shared_widget_custom_type from "../../../../shared/widget/custom/type"
 import * as /* [auto-meaningful-name] */Module_43 from /* 43 */"../../../../../unrestored/shared/1571/2636/43"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../../unrestored/shared/1571/2636/37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../redux/index"
 import * as /* [auto-meaningful-name] */Module_9 from /* 9 */"../../../../../unrestored/shared/1571/2636/9"
 import * as /* [auto-meaningful-name] */Redux_common_actions from "../../../redux/common/actions"
 import * as /* [auto-meaningful-name] */Module_24 from /* 24 */"../../../../../unrestored/shared/1571/2636/24/index"

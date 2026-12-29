@@ -8,7 +8,7 @@
 
 import * as /* [auto-meaningful-name] */Module_112 from /* 112 */"../../../34/347/112"
 import * as /* [auto-meaningful-name] */Module_6 from /* 6 */"../../../6"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../index"
 import /* [auto-meaningful-name] */React from /* 0 */"react"
 import * as /* [auto-meaningful-name] */Module_548 from /* 548 */"../../../548/index"

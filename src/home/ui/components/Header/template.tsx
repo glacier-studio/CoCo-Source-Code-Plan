@@ -39,7 +39,7 @@ const serviceAgreementList = [
 ]
 
 interface HeaderViewProps {
-  userInfo: (/** TODO */any)
+  userInfo: (/** TODO */ any)
   setSignDialogVisibleAction(/** TODO */unknown: boolean): void
   asyncSetUserInfoAction(/** TODO */unknown: null): void
   courseListVisible: boolean

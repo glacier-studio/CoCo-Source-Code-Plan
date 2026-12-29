@@ -9,7 +9,7 @@
 import { N } from "../../../../src/editor/widget/internal/storage"
 import * as /* [auto-meaningful-name] */Module_53 from /* 53 */"./53"
 import * as /* [auto-meaningful-name] */Module_26 from /* 26 */"./26/index"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"./37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Module_75 from /* 75 */"./75"
 import * as /* [auto-meaningful-name] */Module_133 from /* 133 */"./133/index"
 import * as /* [auto-meaningful-name] */Module_190 from /* 190 */"./190"

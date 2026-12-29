@@ -16,7 +16,7 @@ import * as /* [auto-meaningful-name] */Module_89 from /* 89 */"../89"
 import * as /* [auto-meaningful-name] */Src_shared_tools_index from /* 15 */"../../../../../../../src/shared/tools/index"
 import * as /* [auto-meaningful-name] */Module_413 from /* 413 */"./413"
 import * as /* [auto-meaningful-name] */Module_112 from /* 112 */"../../../34/347/112"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../../src/shared/player/console"
 function d(e, t, n, d) {
   var p
   var f = Module_12.b(e)

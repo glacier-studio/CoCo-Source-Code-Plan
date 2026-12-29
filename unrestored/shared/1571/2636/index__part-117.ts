@@ -9,7 +9,7 @@
 import { rb } from "./index__part-92"
 import { lb } from "./index__part-93"
 import { hb, mb } from "./index__part-94"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"./37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Module_163 from /* 163 */"./163"
 import * as /* [auto-meaningful-name] */Module_131 from /* 131 */"./131"
 import * as /* [auto-meaningful-name] */Src_editor_widget_builtIn_types from /* 5 */"../../../../src/editor/widget/built-in/types"

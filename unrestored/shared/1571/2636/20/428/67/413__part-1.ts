@@ -10,7 +10,7 @@ import { E } from "./413__part-0"
 import /* [auto-meaningful-name] */React from /* 0 */"react"
 import * as /* [auto-meaningful-name] */Module_545 from /* 545 */"../../../545"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../index"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../../src/shared/player/console"
 var T = function (e) {
   var t = e.id
   var /* [auto-meaningful-name] */e$type = e.type

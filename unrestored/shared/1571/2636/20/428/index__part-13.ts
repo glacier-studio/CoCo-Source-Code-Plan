@@ -14,7 +14,7 @@ import * as /* [auto-meaningful-name] */Module_14 from /* 14 */"../../14"
 import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"../../7"
 import /* [auto-meaningful-name] */RegeneratorRuntime from /* 1 */"regenerator-runtime"
 import * as /* [auto-meaningful-name] */Module_12 from /* 12 */"./12"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_190 from /* 190 */"../../190"
 var sc = new Array()
 function cc(e) {

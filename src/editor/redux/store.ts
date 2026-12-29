@@ -23,6 +23,8 @@ import { a as ReduxSaga } from "../../../unrestored/shared/1571/2636/48/489"
 import * as /* [auto-meaningful-name] */Redux from "redux"
 import * as /* [auto-meaningful-name] */Module_481 from /* 481 */"../../../unrestored/shared/1571/2636/481/index"
 import * as /* [auto-meaningful-name] */Module_467 from /* 467 */"../../../unrestored/shared/1571/2636/467"
+import type { DefaultRootState } from "react-redux"
+
 var pl = RegeneratorRuntime.mark(gl)
 var fl = RegeneratorRuntime.mark(_l)
 var hl = RegeneratorRuntime.mark(vl)
@@ -227,7 +229,7 @@ if (!window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__) {
 }
 
 const sagaMiddleware = ReduxSaga()
-export const store = Redux.createStore(Ot, Redux.applyMiddleware(sagaMiddleware))
+export const store = Redux.createStore<DefaultRootState>(Ot, Redux.applyMiddleware(sagaMiddleware))
 
 export function getStore() {
   return store
@@ -235,7 +237,7 @@ export function getStore() {
 
 sagaMiddleware.run(Rl)
 
-export function dispatch(action) {
+export function dispatch(action: Redux.AnyAction) {
   return store.dispatch(action)
 }
 

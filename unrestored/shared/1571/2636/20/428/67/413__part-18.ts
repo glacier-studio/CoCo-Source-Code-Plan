@@ -31,7 +31,7 @@ import * as /* [auto-meaningful-name] */Module_112 from /* 112 */"../../../34/34
 import * as /* [auto-meaningful-name] */Module_6 from /* 6 */"../../../6"
 import * as /* [auto-meaningful-name] */Module_28 from /* 28 */"../../../28/index"
 import * as /* [auto-meaningful-name] */Module_242 from /* 242 */"../242"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../index"
 import /* [auto-meaningful-name] */Classnames from /* 8 */"classnames"
 import * as /* [auto-meaningful-name] */Module_11 from /* 11 */"../../../11"

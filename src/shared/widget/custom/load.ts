@@ -20,7 +20,6 @@ export { isExtensions, isExtensions as q } from "./type"
 
 import BabelRuntimeHelperRegeneratorRuntime from "regenerator-runtime"
 import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"../../../../unrestored/shared/1571/2636/7"
-import * as /* [auto-meaningful-name] */Module_6 from /* 6 */"../../../../unrestored/shared/1571/2636/6"
 import * as AntdMobile from "antd-mobile"
 import Color from "color"
 import React, { ReactNode } from "react"
@@ -39,8 +38,9 @@ import * as /* [auto-meaningful-name] */Module_53 from /* 53 */"../../../../unre
 import * as Shop from "./shop"
 import * as Restrict from "./restrict"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"../../../../unrestored/shared/1571/2636/20/index"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../unrestored/shared/1571/2636/55"
-import * as /* [auto-meaningful-name] */Module_85 from /* 85 */"../../../../unrestored/shared/1571/2636/34/85"
+import { EditorConsole } from "../../player/console"
+import * as /* [auto-meaningful-name] */Module_85 from /* 85 */"./language"
+import { extendCustomWidgetMessage, formatWidgetMessage, getInternalExtensionLanguageId, getWidgetNameLanguageId } from "./language"
 import * as Type from "./type"
 
 import * as types from "./types"
@@ -62,9 +62,9 @@ class InvisibleWidget implements types.InvisibleWidget {
 
   public widgetLog(this: this, message: string, values?: unknown): void {
     if (!Type.isExtensions(this.__widgetType)) {
-      message = Module_85.b(this.__widgetType, message)
+      message = getInternalExtensionLanguageId(this.__widgetType, message)
     }
-    Module_55.b.widgetLog({
+    EditorConsole.widgetLog({
       widgetId: this.__widgetId,
       widgetType: this.__widgetType,
       message,
@@ -74,9 +74,9 @@ class InvisibleWidget implements types.InvisibleWidget {
 
   public widgetWarn(this: this, message: string, values?: unknown): void {
     if (!Type.isExtensions(this.__widgetType)) {
-      message = Module_85.b(this.__widgetType, message)
+      message = getInternalExtensionLanguageId(this.__widgetType, message)
     }
-    Module_55.b.widgetWarn({
+    EditorConsole.widgetWarn({
       widgetId: this.__widgetId,
       widgetType: this.__widgetType,
       message,
@@ -86,9 +86,9 @@ class InvisibleWidget implements types.InvisibleWidget {
 
   public widgetError(this: this, message: string, values?: unknown): void {
     if (!Type.isExtensions(this.__widgetType)) {
-      message = Module_85.b(this.__widgetType, message)
+      message = getInternalExtensionLanguageId(this.__widgetType, message)
     }
-    Module_55.b.widgetError({
+    EditorConsole.widgetError({
       widgetId: this.__widgetId,
       widgetType: this.__widgetType,
       message,
@@ -131,9 +131,9 @@ class VisibleWidget implements types.VisibleWidget {
 
   public widgetLog(this: this, message: string, values?: unknown): void {
     if (!Type.isExtensions(this.__widgetType)) {
-      message = Module_85.b(this.__widgetType, message)
+      message = getInternalExtensionLanguageId(this.__widgetType, message)
     }
-    Module_55.b.widgetLog({
+    EditorConsole.widgetLog({
       widgetId: this.__widgetId,
       widgetType: this.__widgetType,
       message,
@@ -143,9 +143,9 @@ class VisibleWidget implements types.VisibleWidget {
 
   public widgetWarn(this: this, message: string, values?: unknown): void {
     if (!Type.isExtensions(this.__widgetType)) {
-      message = Module_85.b(this.__widgetType, message)
+      message = getInternalExtensionLanguageId(this.__widgetType, message)
     }
-    Module_55.b.widgetWarn({
+    EditorConsole.widgetWarn({
       widgetId: this.__widgetId,
       widgetType: this.__widgetType,
       message,
@@ -155,9 +155,9 @@ class VisibleWidget implements types.VisibleWidget {
 
   public widgetError(this: this, message: string, values?: unknown): void {
     if (!Type.isExtensions(this.__widgetType)) {
-      message = Module_85.b(this.__widgetType, message)
+      message = getInternalExtensionLanguageId(this.__widgetType, message)
     }
-    Module_55.b.widgetError({
+    EditorConsole.widgetError({
       widgetId: this.__widgetId,
       widgetType: this.__widgetType,
       message,
@@ -408,7 +408,7 @@ function toInternalWidget(types: types.Types, widget: types.Widget): Internal.Wi
         if (!readonly && !hidePropertyEditor) {
           const editConfig: Internal.EditConfig = {
             type: finalEditorType,
-            label: Type.isExtensions(type) ? Module_85.b(type, key) : Module_85.b(type, label),
+            label: Type.isExtensions(type) ? getInternalExtensionLanguageId(type, key) : getInternalExtensionLanguageId(type, label),
             key,
             addonAfter: unit
           }
@@ -418,7 +418,7 @@ function toInternalWidget(types: types.Types, widget: types.Widget): Internal.Wi
             } else {
               editConfig.dropdown = dropdown.map(function (dropdownItem: types.DropdownItemTypes): types.DropdownItemTypes {
                 return {
-                  label: Module_85.a(type, dropdownItem.label) || dropdownItem.label,
+                  label: formatWidgetMessage(type, dropdownItem.label) || dropdownItem.label,
                   value: dropdownItem.value
                 }
               })
@@ -451,19 +451,19 @@ function toInternalWidget(types: types.Types, widget: types.Widget): Internal.Wi
     const { url } = types.docs
     editConfigs.push({ type: "HelpUrl", url })
   }
-  const b: string = Module_85.c(type)
+  const widgetNameLanguageId = getWidgetNameLanguageId(type)
   return {
     type,
     icon,
-    title: contentTextField ? "" : b,
-    contentTextField: contentTextField,
+    title: contentTextField ? "" : widgetNameLanguageId,
+    contentTextField,
     hasAnyWidget: !!types.hasAnyWidget,
-    previewAreaWidgetTitle: b,
+    previewAreaWidgetTitle: widgetNameLanguageId,
     component: widget,
     widget: {
       size,
       isGlobalWidget,
-      attributes: Module_6.a({}, attributes)
+      attributes: { ...attributes }
     },
     editConfig: editConfigs,
     isInvisibleWidget,
@@ -631,11 +631,11 @@ export function registerCustomWidget(
     Store.dispatch(openConfirmDialogAction({
       onConfirm: registered,
       onCancel,
-      allowText: Language.format(Language.zh_CN, "ExtensionWidget.overwrite").toString(),
+      allowText: Language.format(Language.zh_CN, "ExtensionWidget.overwrite")!.toString(),
       title: Language.format(Language.zh_CN, "ExtensionWidget.dialogTitle", {
         title,
         type: unprefixedType
-      }).toString(),
+      })!.toString(),
       isDangerous: true
     }))
   } else {
@@ -683,7 +683,7 @@ function z(e, t) {
       })
     }
   }
-  Module_85.d(e$types, e$messages)
+  extendCustomWidgetMessage(e$types, e$messages)
   var o = toInternalWidget(e$types, t)
   Storage.addUnsafeExtension({
     types: e$types,
@@ -900,8 +900,8 @@ function ne() {
 }
 
 export function getWidgetTitle(type: string) {
-  var widget = Storage.getExtension(type)
-  return widget ? Module_85.a(type, widget.types.title) : ""
+  const widget = Storage.getExtension(type)
+  return widget ? formatWidgetMessage(type, widget.types.title) : ""
 }
 
 export function getPropertyTypes(type: string, key: string): types.PropertyTypes | void {

@@ -7,7 +7,7 @@
 "use strict"
 
 import * as /* [auto-meaningful-name] */Module_43 from /* 43 */"./43"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"./37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Src_editor_redux_common_actions from /* 2 */"../../../../src/editor/redux/common/actions"
 import * as /* [auto-meaningful-name] */Module_24 from /* 24 */"./24/index"
 import * as /* [auto-meaningful-name] */OtJson1 from /* 31 */"ot-json1"

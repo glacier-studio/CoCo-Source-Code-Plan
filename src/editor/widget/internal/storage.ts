@@ -23,7 +23,7 @@ import * as /* [auto-meaningful-name] */Module_95 from /* 95 */"../../../../unre
 import * as /* [auto-meaningful-name] */Module_190 from /* 190 */"../../../../unrestored/shared/1571/2636/190"
 import * as /* [auto-meaningful-name] */Module_133 from /* 133 */"../../../../unrestored/shared/1571/2636/133"
 import * as /* [auto-meaningful-name] */Module_75 from /* 75 */"../../../../unrestored/shared/1571/2636/75"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../unrestored/shared/1571/2636/37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../redux/index"
 import * as /* [auto-meaningful-name] */Module_26 from /* 26 */"../../../../unrestored/shared/1571/2636/26/index"
 import * as /* [auto-meaningful-name] */Module_53 from /* 53 */"../../../../unrestored/shared/1571/2636/53"
 import { Widget } from "./types"

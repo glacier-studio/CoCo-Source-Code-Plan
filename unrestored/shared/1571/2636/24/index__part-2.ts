@@ -23,7 +23,7 @@ import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"../7"
 import /* [auto-meaningful-name] */RegeneratorRuntime from /* 1 */"regenerator-runtime"
 var o
 var r
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Socket_ioClient from /* 485 */"socket.io-client"
 import /* [auto-meaningful-name] */Socket_ioClient1 from /* 485 */"socket.io-client"
 var /* [auto-meaningful-name] */require_57_$$_$$_$$_$$_$$_src_shared_env$a$oTSocketHost = require(/* 57 */"../../../../../src/shared/env").a.oTSocketHost

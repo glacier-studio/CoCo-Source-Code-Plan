@@ -1,7 +1,7 @@
 import * as /* [auto-meaningful-name] */Shared_widget_custom_load from "../../../../shared/widget/custom/load"
 import * as /* [auto-meaningful-name] */Shared_ui_language from "../../../../shared/ui/language"
 import * as /* [auto-meaningful-name] */Shared_widget_custom_type from "../../../../shared/widget/custom/type"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../../unrestored/shared/1571/2636/37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../redux/index"
 import * as /* [auto-meaningful-name] */Redux_common_actions from "../../../redux/common/actions"
 import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"../../../../../unrestored/shared/1571/2636/7"
 import /* [auto-meaningful-name] */RegeneratorRuntime from "regenerator-runtime"

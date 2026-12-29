@@ -19,7 +19,7 @@ import * as /* [auto-meaningful-name] */Src_shared_ui_language from /* 23 */"../
 import * as /* [auto-meaningful-name] */Module_7 from /* 7 */"./7"
 import /* [auto-meaningful-name] */RegeneratorRuntime from /* 1 */"regenerator-runtime"
 import * as /* [auto-meaningful-name] */Module_123 from /* 123 */"./123/index"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"./37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../src/editor/redux/index"
 function Sg(e) {
   var t = Module_37.b()
   return [

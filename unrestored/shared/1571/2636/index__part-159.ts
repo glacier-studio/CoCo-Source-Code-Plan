@@ -8,7 +8,7 @@
 
 import { we } from "./index__part-6"
 import { GS } from "./index__part-158"
-import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"./37/index"
+import * as /* [auto-meaningful-name] */Module_37 from /* 37 */"../../../../src/editor/redux/index"
 import * as /* [auto-meaningful-name] */Module_20 from /* 20 */"./20/index"
 import /* [auto-meaningful-name] */Lodash from /* 30 */"lodash"
 import * as /* [auto-meaningful-name] */Src_editor_widget_builtIn_types from /* 5 */"../../../../src/editor/widget/built-in/types"

@@ -12,7 +12,7 @@ import * as /* [auto-meaningful-name] */Module_47 from /* 47 */"../47"
 import * as /* [auto-meaningful-name] */Module_139 from /* 139 */"./139"
 import * as /* [auto-meaningful-name] */Module_209 from /* 209 */"./209/index"
 import * as /* [auto-meaningful-name] */Module_323 from /* 323 */"../323"
-import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../55"
+import * as /* [auto-meaningful-name] */Module_55 from /* 55 */"../../../../../src/shared/player/console"
 import * as /* [auto-meaningful-name] */Module_28 from /* 28 */"../28/index"
 var k = ["Coco", "AsyncScheduler", "asyncScheduler"]
 function x(e) {
